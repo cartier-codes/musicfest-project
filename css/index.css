@@ -1,0 +1,283 @@
+@import "./utils/navigation.css";
+@import "./utils/footer.css";
+@import "./utils/global.css";
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/Geist-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "LincolnMITRE";
+  src: url("../fonts/LincolnMITRE-LM.otf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "JetBrains";
+  src: url("../fonts/JetBrainsMonoNerdFont-Medium.ttf");
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Variable.ttf");
+}
+
+@font-face {
+  font-family: "Sentient";
+  src: url("../fonts/Sentient-Variable.ttf");
+}
+/* Global */
+
+
+.home-picture img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.home-picture{
+    border: 1px solid black;
+}
+
+
+/* Images */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Main title section */
+.title-container {
+  display: flex;
+  align-items: center;
+  gap: 0.2em;
+}
+
+.title-container-left {
+  padding-left: 0.4em;
+  flex: 1;
+  min-width: 0;
+}
+
+.title-container-left h1 {
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  font-family: "LincolnMITRE";
+}
+
+.title-container-left a {
+  font-size: 0.7rem;
+  color: black;
+  border: 1px solid black;
+  padding: 0.2em;
+  border-radius: 4px;
+  font-family: "JetBrains";
+}
+
+.title-container-left a:hover {
+  color: white;
+  background-color: black;
+}
+
+.title-container-image {
+  padding-top: 0.5em;
+  flex: 1;
+  min-width: 0;
+}
+
+.title-container-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.title-container-image p {
+  font-size: 0.5rem;
+}
+
+/* Main */
+main {
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid black;
+}
+
+#picture-subtitle {
+  font-family: "Satoshi";
+}
+
+/* About Us */
+
+.about-us-container h1 {
+  font-family: "Geist";
+}
+
+.about-us-container p {
+  font-family: "Satoshi";
+}
+/* Ticker */
+.ticker {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 20px;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.ticker span {
+  position: absolute;
+  left: 0;
+  white-space: nowrap;
+  animation: travel 7s steps(20, end) infinite;
+}
+
+@keyframes travel {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+  .date-container li a{
+    color:black;
+  }
+  .date-container li a:hover{
+    text-decoration: underline;
+  }
+
+
+.date-container{
+    margin-left: 1em;
+    margin-bottom: 1em;
+}
+.date-container li{
+    list-style-type: none;
+    font-family: "JetBrains";
+    margin-bottom: 0.5em;
+}
+/* Mobile */
+@media (max-width: 480px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-container {
+    flex-wrap: wrap;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+}
+
+/* Tablet */
+@media (min-width: 755px) {
+  nav {
+    font-size: 1.5rem;
+  }
+  .title-container-left {
+    padding-left: 1em;
+  }
+  .title-container-left h1 {
+    font-size: 4rem;
+  }
+  .title-container-left a {
+    margin-left: 1em;
+    font-size: 0.9rem;
+  }
+  .home-picture img {
+    height: 35vw;
+    max-height: 325px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .about-us-container h1 {
+    font-size: 2.75rem;
+  }
+  .about-us-container p {
+    font-size: 1.5rem;
+  }
+  #picture-subtitle {
+    font-size: 0.8rem;
+  }
+  .date-container{
+    font-size: 1.3rem;
+  }
+  .ticker{
+    height: 25px;
+    font-size: 1.2rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .nav-container {
+    gap: 0.5em;
+  }
+  nav {
+    font-size: 2.5rem;
+  }
+  .home-picture img {
+    height: 45vw;
+    max-height: 630px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .title-container-left {
+    padding-left: 1em;
+  }
+  .title-container-left h1 {
+    font-size: 6rem;
+  }
+  .title-container-left a {
+    margin-left: 1em;
+    font-size: 1.2rem;
+  }
+  .home-picture img {
+    height: 35vw;
+    max-height: 325px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .about-us-container{
+    padding-left: 2em;
+  }
+  .about-us-container h1 {
+    font-size: 3.5rem;
+  }
+  .about-us-container p {
+    font-size: 1.5rem;
+    max-width: 70%;
+  }
+  #picture-subtitle {
+    font-size: 0.8rem;
+  }
+  .footer{
+    font-size: 1.25rem;
+  }
+  .ticker{
+    height: 30px;
+    font-size: 1.25rem;
+  }
+
+}
+
+/* Desktop */
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .ticker span {
+    animation: none;
+  }
+}

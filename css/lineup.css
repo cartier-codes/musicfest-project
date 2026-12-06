@@ -1,0 +1,166 @@
+@import "./utils/navigation.css";
+@import "./utils/footer.css";
+@import "./utils/global.css";
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/Geist-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "LincolnMITRE";
+  src: url("../fonts/LincolnMITRE-LM.otf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "JetBrains";
+  src: url("../fonts/JetBrainsMonoNerdFont-Medium.ttf");
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Variable.ttf");
+}
+
+@font-face {
+  font-family: "Sentient";
+  src: url("../fonts/Sentient-Variable.ttf");
+}
+
+main h1 {
+  font-size: 3rem;
+  font-family: "Satoshi";
+}
+
+nav {
+  border-bottom: 1px solid black;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid black;
+}
+.card h3 {
+  font-size: 2.25rem;
+  font-family: "LincolnMITRE";
+  text-decoration: underline;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card p {
+  line-height: 1.5;
+  font-size: 1rem;
+  font-family: "Satoshi";
+}
+.link-container {
+  font-family: "JetBrains";
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+}
+
+.link-container a {
+  padding: 0.2em;
+  border: 1px solid beige;
+  margin: 0.4em;
+  color: white;
+  background-color: black;
+}
+
+.link-container a:hover{
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+}
+/* Mobile */
+@media (max-width: 554px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-container {
+    flex-wrap: wrap;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+}
+
+/* Tablet */
+@media (min-width: 555px) {
+  nav {
+    font-size: 1.5rem;
+  }
+  main h1 {
+    font-size: 4rem;
+  }
+  .home-picture img {
+    height: 35vw;
+    max-height: 325px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .ticker {
+    height: 25px;
+    font-size: 1.2rem;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0.5em;
+  }
+  .card p {
+    font-size: 1.5rem;
+    margin-left: 0.2em;
+  }
+  .link-container a{
+    padding: 0.4em;
+    margin: 0.8em;
+
+} 
+
+}
+@media (min-width: 900px) {
+    .cards{
+            grid-template-columns: repeat(3, 1fr);
+    }
+}
+/* Desktop */
+@media (min-width: 1200px) {
+  .nav-container {
+    gap: 0.5em;
+  }
+  nav {
+    font-size: 2.5rem;
+  }
+  .footer {
+    font-size: 1.25rem;
+  }
+  .ticker {
+    height: 30px;
+    font-size: 1.25rem;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0.5em;
+  }
+}

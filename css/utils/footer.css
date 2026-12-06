@@ -1,0 +1,50 @@
+/* Footer */
+.footer {
+  width: 100%;
+  padding: 20px 4% 10px;
+  background: black;
+  color: white;
+  margin-top: 1rem;
+  border-top: 1px solid black;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.1em;
+  padding-bottom: 30px;
+}
+
+.footer-brand h3 {
+  margin: 0 0 8px;
+  font-family: "Sentient";
+}
+
+.footer-brand p {
+  margin: 0;
+  color: white;
+  font-family: "Satoshi";
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: white;
+  font-family: "LincolnMITRE";
+}
+
+.footer-links a:hover {
+  color: #aaa;
+}
+
+.footer-copyright {
+  border-top: 1px solid white;
+  padding-top: 15px;
+  color: white;
+  font-size: 0.85rem;
+  font-family: "Geist";
+}
