@@ -137,11 +137,7 @@ nav {
 } 
 
 }
-@media (min-width: 900px) {
-    .cards{
-            grid-template-columns: repeat(3, 1fr);
-    }
-}
+
 /* Desktop */
 @media (min-width: 1200px) {
   .nav-container {

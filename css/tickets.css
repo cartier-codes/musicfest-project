@@ -1,0 +1,28 @@
+@import "./utils/navigation.css";
+@import "./utils/footer.css";
+@import "./utils/global.css";
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/Geist-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "LincolnMITRE";
+  src: url("../fonts/LincolnMITRE-LM.otf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "JetBrains";
+  src: url("../fonts/JetBrainsMonoNerdFont-Medium.ttf");
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Variable.ttf");
+}
+
+@font-face {
+  font-family: "Sentient";
+  src: url("../fonts/Sentient-Variable.ttf");
+}
