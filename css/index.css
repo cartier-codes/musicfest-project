@@ -114,33 +114,6 @@ main {
 .about-us-container p {
   font-family: "Satoshi";
 }
-/* Ticker */
-.ticker {
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-  height: 20px;
-  border-top: 1px solid black;
-  border-bottom: 1px solid black;
-}
-
-.ticker span {
-  position: absolute;
-  left: 0;
-  white-space: nowrap;
-  animation: travel 7s steps(20, end) infinite;
-}
-
-@keyframes travel {
-  0% {
-    transform: translateX(-100%);
-  }
-
-  100% {
-    transform: translateX(100vw);
-  }
-}
-
   .date-container li a{
     color:black;
   }
@@ -160,15 +133,6 @@ main {
 }
 /* Mobile */
 @media (max-width: 480px) {
-  nav {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  .nav-container {
-    flex-wrap: wrap;
-  }
-
   .footer-content {
     flex-direction: column;
     align-items: center;

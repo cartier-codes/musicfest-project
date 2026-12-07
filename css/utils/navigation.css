@@ -6,6 +6,7 @@ nav {
   align-items: center;
   font-family: "Geist", sans-serif;
   font-weight: 600;
+  padding-bottom: 1rem;
 }
 
 .nav-container {
@@ -24,4 +25,11 @@ nav {
 
 .nav-item a:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
 }

@@ -1,12 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/tickets.css">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/tickets.css" />
+    <title>Tickets - MusicFest</title>
+    <script src="../js/ticket.js" defer></script>
+  </head>
+  <body>
+    <div id="page">
+      <nav>
+        <header>MusicFest</header>
+        <ul class="nav-container">
+          <li class="nav-item"><a href="../index.html">Home</a></li>
+          <li class="nav-item"><a href="lineup.html">Lineup</a></li>
+          <li class="nav-item"><a href="tickets.html">Tickets</a></li>
+          <li class="nav-item"><a href="schedule.html">Schedule</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <h2 id="ticket-title">Tickets</h2>
+        <form>
+          <div id="first-name-container">
+            <label for="first_name">First name: </label>
+            <input
+              type="text"
+              name="first_name"
+              id="first_name"
+              placeholder="First name"
+              required
+            />
+          </div>
+
+          <div id="last-name-container">
+            <label for="last_name">Last name: </label>
+            <input
+              type="text"
+              name="last_name"
+              id="last_name"
+              placeholder="Last name"
+              required
+            />
+          </div>
+
+          <label for="email">Email: </label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="example@gmail.com"
+            required
+          />
+
+          <label for="tickets">Number of tickets:</label>
+          <select id="tickets" name="tickets" required>
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+          <label for="type">Ticket type: </label>
+          <select name="type" id="type">
+            <option value="AN">Adult - Normal</option>
+            <option value="YAN">Young Adult - Normal</option>
+            <option value="AVIP">Adult - VIP</option>
+            <option value="YAN">Young Adult - VIP</option>
+            <option value="AVIP">Group - Normal</option>
+            <option value="AVIP">Group - VIP</option>
+          </select>
+          <div id="button-group" role="group" aria-label="Payment method">
+            <button type="button" class="pay-button" data-tier="apple-pay">
+              Apple Pay
+            </button>
+            <button type="button" class="pay-button" data-tier="visa">
+              Visa/Mastercard
+            </button>
+            <button type="button" class="pay-button" data-tier="paypal">
+              Pay Pal
+            </button>
+          </div>
+
+          <div id="special-requirements-container">
+            <label for="special">Special Requirements:</label>
+            <input
+              type="text"
+              name="special"
+              id="special"
+              placeholder="If you have none, put N/A"
+            />
+          </div>
+
+          <div id="agreement-container">
+            <input type="checkbox" name="agreement" id="agreement" required />
+            <label for="agreement"
+              >An agreement to our terms &amp; conditions</label
+            >
+          </div>
+
+          <button type="submit">Submit</button>
+        </form>
+      </main>
+
+        <div class="ticker">
+        <span>MEMORIES /// MEMORIES /// MEMORIES /// </span>
+      </div>
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>MusicFest 2026</h3>
+            <p>A must-go British festival.</p>
+          </div>
+
+          <div class="footer-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-copyright">
+          <p>© 2026 MusicFest. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
 </html>

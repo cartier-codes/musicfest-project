@@ -16,3 +16,31 @@ body {
 a {
   text-decoration: none;
 }
+
+
+/* Ticker */
+.ticker {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 20px;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.ticker span {
+  position: absolute;
+  left: 0;
+  white-space: nowrap;
+  animation: travel 7s steps(20, end) infinite;
+}
+
+@keyframes travel {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100vw);
+  }
+}
